@@ -1,2 +1,2 @@
-phonenumbers>=9.0.43
+phonenumbers>=9.0.44
 dnspython>=2.8.0
